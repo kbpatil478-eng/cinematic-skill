@@ -3,7 +3,7 @@
 One board, snake layout: four rows, camera travels hero to hero,
 then pulls back to the whole board under the title.
 """
-from engine import BigText, Card, Counter, Film, PenMark, Print, Route, Stamp
+from engine import BigText, Card, Film, PenMark, Print, Route, Stamp
 
 GOLD = (240, 180, 80)
 CREAM = (245, 238, 220)
@@ -39,7 +39,7 @@ def build_film(doc):
     # routes between heroes draw on as each new line starts
     order = [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
     for a, b in zip(order, order[1:]):
-        film.add(Route(POS[a], POS[b], t_in=L(b) - 0.25, dur=0.6, bend=-0.18, width=20, rgb=TEAL))
+        film.add(Route(POS[a], POS[b], t_in=L(b) - 0.25, dur=0.6, bend=-0.08, width=14, rgb=(40, 120, 130)))
 
     # 1 poster print, 2 the question
     film.add(Print("P01", *POS[1], 2300, rot=-1.5, t_in=L(1) - 0.1, pin=False,
@@ -59,18 +59,24 @@ def build_film(doc):
                    t_in=W(5, "गायब") - 0.1, rgb=RED))
 
     # 7 the year rolls up
-    film.add(Counter(*POS[7], 900, 2008, W(7, "आठ") - 0.6, dur=1.1, caption="GITHUB AAYA", rgb=GOLD, start=1990))
+    film.add(BigText("2008", *POS[7], 950, L(7) + 0.1, rgb=GOLD, type_on=0.9, hit=0.5))
+    film.add(BigText("GITHUB AAYA", POS[7][0], POS[7][1] + 620, 270, W(7, "गिटहब") - 0.1, rgb=CREAM))
 
     # 12 and 14 big type moments
-    film.add(BigText("OPEN SOURCE", *POS[12], 700, W(12, "ओपन") - 0.15, rgb=CREAM, hit=0.7))
+    film.add(BigText("OPEN SOURCE", *POS[12], 700, L(12) + 0.1, rgb=CREAM, hit=0.7))
     film.add(BigText("BAANTNE SE", POS[14][0], POS[14][1] - 380, 640, L(14) + 0.1, rgb=CREAM))
-    film.add(BigText("BADHTA HAI", POS[14][0], POS[14][1] + 380, 640, W(14, "बढ़ता") - 0.15, rgb=GOLD, hit=0.6))
+    film.add(BigText("BADHTA HAI", POS[14][0], POS[14][1] + 380, 640, W(14, "ज्ञान", nth=1) - 0.1, rgb=GOLD, hit=0.6))
 
     # 16 title in the last cell
     film.add(BigText("CODE SE", POS[16][0], POS[16][1] - 560, 660, L(16) + 0.1, rgb=CREAM, type_on=0.6))
     film.add(BigText("DUNIYA TAK", POS[16][0], POS[16][1] + 120, 660, W(16, "दुनिया") - 0.15, rgb=GOLD, type_on=0.6))
     film.add(PenMark("underline", POS[16][0], POS[16][1] + 620, 4200, 60,
                      t_in=W(16, "शुरू") - 0.2, dur=0.5, width=34, rgb=TEAL))
+
+    # sound: riser into GitHub, boom on the title, quiet room bed
+    film.cue("riser", L(7) - 1.3, 0.5, dur=1.2)
+    film.cue("boom", L(16) + 0.1, 0.55)
+    film.room_tone = [[0, film.duration]]
 
     # camera: hero to hero, then the whole board
     zooms = {1: 0.5, 2: 0.52, 5: 0.66, 7: 0.6, 12: 0.55, 14: 0.52, 16: 0.55}
