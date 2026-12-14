@@ -1,0 +1,146 @@
+{
+ "title": "Code Se Duniya Tak",
+ "takes": [
+  {
+   "take": "T01_cold_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Ek akela coder. Ek andhera kamra. Ek chhota sa sawaal.",
+     "spoken": "एक अकेला कोडर। एक अँधेरा कमरा। एक छोटा सा सवाल।",
+     "hero": "poster print, slow push in",
+     "typed": "EK AKELA CODER",
+     "gap_after": 0.8
+    },
+    {
+     "id": 2,
+     "text": "Kya ek line of code duniya badal sakta hai?",
+     "spoken": "क्या एक लाइन ऑफ़ कोड दुनिया बदल सकता है?",
+     "hero": "big question type",
+     "typed": "EK LINE OF CODE?",
+     "gap_after": 1.0
+    }
+   ]
+  },
+  {
+   "take": "T02_band_code",
+   "lines": [
+    {
+     "id": 3,
+     "text": "Woh code likhta hai. Galti hoti hai. Phir dobara koshish hoti hai.",
+     "spoken": "वह कोड लिखता है। गलती होती है। फिर दोबारा कोशिश होती है।",
+     "hero": "card LIKHO",
+     "typed": "LIKHO"
+    },
+    {
+     "id": 4,
+     "text": "Pehle code sirf usi ke computer mein band rehta tha.",
+     "spoken": "पहले कोड सिर्फ़ उसी के कंप्यूटर में बंद रहता था।",
+     "hero": "card EK COMPUTER",
+     "typed": "EK COMPUTER"
+    },
+    {
+     "id": 5,
+     "text": "Computer kharab, to mehnat bhi gayab.",
+     "spoken": "कंप्यूटर खराब, तो मेहनत भी गायब।",
+     "hero": "stamp GAYAB on the card",
+     "typed": "GAYAB"
+    },
+    {
+     "id": 6,
+     "text": "Aur doosra insaan, wahi kaam shuru se karta tha.",
+     "spoken": "और दूसरा इंसान, वही काम शुरू से करता था।",
+     "hero": "card SHURU SE",
+     "typed": "SHURU SE"
+    }
+   ]
+  },
+  {
+   "take": "T03_github",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Phir 2008 mein GitHub aaya.",
+     "spoken": "फिर दो हज़ार आठ में गिटहब आया।",
+     "hero": "counter rolling to 2008",
+     "typed": "2008"
+    },
+    {
+     "id": 8,
+     "text": "Yeh sirf code rakhne ki jagah nahi thi.",
+     "spoken": "यह सिर्फ़ कोड रखने की जगह नहीं थी।",
+     "hero": "card GITHUB",
+     "typed": "GITHUB"
+    },
+    {
+     "id": 9,
+     "text": "Yeh duniya bhar ke logon ki chaupaal ban gayi.",
+     "spoken": "यह दुनिया भर के लोगों की चौपाल बन गई।",
+     "hero": "card CHAUPAAL with routes",
+     "typed": "CHAUPAAL"
+    },
+    {
+     "id": 10,
+     "text": "Har badlaav ki kahani yahan darj hoti hai.",
+     "spoken": "हर बदलाव की कहानी यहाँ दर्ज होती है।",
+     "hero": "card HAR BADLAAV",
+     "typed": "HAR BADLAAV"
+    },
+    {
+     "id": 11,
+     "text": "Koi student shuruaat karta hai. Koi anjaan galti theek kar deta hai.",
+     "spoken": "कोई छात्र शुरुआत करता है। कोई अनजान गलती ठीक कर देता है।",
+     "hero": "card MILKAR",
+     "typed": "MILKAR"
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "id": 12,
+     "text": "Isi ko kehte hain open source.",
+     "spoken": "इसी को कहते हैं ओपन सोर्स।",
+     "hero": "big type OPEN SOURCE",
+     "typed": "OPEN SOURCE",
+     "gap_after": 0.8
+    },
+    {
+     "id": 13,
+     "text": "Code khula hai. Padho, istemaal karo, behtar banao.",
+     "spoken": "कोड खुला है। पढ़ो, इस्तेमाल करो, बेहतर बनाओ।",
+     "hero": "card KHULA CODE",
+     "typed": "KHULA CODE"
+    },
+    {
+     "id": 14,
+     "text": "Gyaan baantne se kam nahi hota. Gyaan baantne se badhta hai.",
+     "spoken": "ज्ञान बाँटने से कम नहीं होता। ज्ञान बाँटने से बढ़ता है।",
+     "hero": "big type BAANTNE SE BADHTA HAI",
+     "typed": "BAANTNE SE BADHTA HAI"
+    },
+    {
+     "id": 15,
+     "text": "Agli baar jab app kholo, us anjaan mehnat ko yaad rakhna.",
+     "spoken": "अगली बार जब ऐप खोलो, उस अनजान मेहनत को याद रखना।",
+     "hero": "card YAAD RAKHNA",
+     "typed": "YAAD RAKHNA"
+    },
+    {
+     "id": 16,
+     "text": "Code se duniya tak ka safar, aaj tumse shuru ho sakta hai.",
+     "spoken": "कोड से दुनिया तक का सफ़र, आज तुमसे शुरू हो सकता है।",
+     "hero": "pull back to whole board, title",
+     "typed": "CODE SE DUNIYA TAK",
+     "gap_after": 1.2
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "GitHub launched publicly in April 2008. Source: en.wikipedia.org/wiki/Timeline_of_GitHub",
+  "The coder in the poster is an AI illustration, not a real person. Poster generated for this film.",
+  "Open source description is a plain language summary, not a licence definition."
+ ]
+}
