@@ -1,0 +1,428 @@
+{
+ "fact_notes": [
+  "Bhangarh kila Rajasthan ke Alwar jile mein hai, solahvi sadi mein bana; suraj dhalne ke baad pravesh varjit ka board ASI ka hai — en.wikipedia.org/wiki/Bhangarh_Fort",
+  "Tantrik aur shraap ki baat lok katha hai, sabit tathya nahi.",
+  "Shaniwar Wada Pune mein Peshwa Bajirao Pratham ke samay bana; Narayanrao ki hatya 1773 mein hui — en.wikipedia.org/wiki/Shaniwar_Wada",
+  "Poornima ki raat pukaar sunai dena lok katha hai.",
+  "Dumas Beach Surat, Gujarat mein hai; paas shamshaan hai; sargoshiyon ki baat lok katha hai — en.wikipedia.org/wiki/Dumas_Beach",
+  "Kuldhara Jaisalmer ke paas Paliwal Brahmanon ka gaanv tha, unneesvi sadi mein khaali hua; mantri aur shraap ki baat lok katha hai — en.wikipedia.org/wiki/Kuldhara",
+  "Saari photos AI-generated illustrations hain, asli jagahon ki asli photo nahi."
+ ],
+ "takes": [
+  {
+   "lines": [
+    {
+     "gap_after": 0.85,
+     "hero": "big type RAAT KE BAARAH",
+     "id": 1,
+     "spoken": "रात के बारह बजे हैं।",
+     "text": "Raat ke baarah baje hain.",
+     "typed": "RAAT KE BAARAH"
+    },
+    {
+     "hero": "card DIN MEIN AAM",
+     "id": 2,
+     "spoken": "कुछ जगहें दिन में आम लगती हैं।",
+     "text": "Kuch jagahen din mein aam lagti hain.",
+     "typed": "DIN MEIN AAM",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "big type ANDHERA",
+     "id": 3,
+     "spoken": "पर अँधेरा होते ही उनकी कहानी बदल जाती है।",
+     "text": "Par andhera hote hi unki kahaani badal jaati hai.",
+     "typed": "ANDHERA HOTE HI",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card RAHASYA",
+     "id": 4,
+     "spoken": "भारत की कुछ जगहें आज भी रहस्य बनी हुई हैं।",
+     "text": "Bharat ki kuch jagahen aaj bhi rahasya bani hui hain.",
+     "typed": "RAHASYA",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card KHAALI KILA",
+     "id": 5,
+     "spoken": "कहीं खाली किला है, कहीं सुनसान गाँव।",
+     "text": "Kahin khaali kila hai, kahin sunsaan gaanv.",
+     "typed": "KHAALI KILA",
+     "gap_after": 0.85
+    },
+    {
+     "gap_after": 1.6,
+     "hero": "big type title tease",
+     "id": 6,
+     "spoken": "आज हम उन्हीं डरावनी जगहों की सैर करेंगे।",
+     "text": "Aaj hum unhi darawni jagahon ki sair karenge.",
+     "typed": "DARAUNI JAGAHEN"
+    }
+   ],
+   "take": "T01_cold_open"
+  },
+  {
+   "lines": [
+    {
+     "hero": "photo bhangarh fort",
+     "id": 7,
+     "spoken": "पहली जगह है राजस्थान का भानगढ़ किला।",
+     "text": "Pehli jagah hai Rajasthan ka Bhangarh kila.",
+     "typed": "BHANGARH",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card SOLAHVI SADI",
+     "id": 8,
+     "spoken": "ये किला सोलहवीं सदी में बना था।",
+     "text": "Ye kila solahvi sadi mein bana tha.",
+     "typed": "SOLAHVI SADI",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card BAZAAR MANDIR MAHAL",
+     "id": 9,
+     "spoken": "कभी यहाँ बाज़ार, मंदिर और महल थे।",
+     "text": "Kabhi yahan bazaar, mandir aur mahal the.",
+     "typed": "BAZAAR MANDIR MAHAL",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card TOOTI DEEWAREIN",
+     "id": 10,
+     "spoken": "आज यहाँ सिर्फ़ टूटी दीवारें बची हैं।",
+     "text": "Aaj yahan sirf tooti deewarein bachi hain.",
+     "typed": "TOOTI DEEWAREIN",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "stamp SHRAAP",
+     "id": 11,
+     "spoken": "कहा जाता है, एक तांत्रिक ने इस नगर को श्राप दिया था।",
+     "text": "Kaha jaata hai, ek tantrik ne is nagar ko shraap diya tha.",
+     "typed": "SHRAAP",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card KHAALI HO GAYA",
+     "id": 12,
+     "spoken": "उसके बाद ये नगर धीरे धीरे खाली हो गया।",
+     "text": "Uske baad ye nagar dheere dheere khaali ho gaya.",
+     "typed": "KHAALI HO GAYA",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "big type MANAA HAI",
+     "id": 13,
+     "spoken": "आज भी यहाँ सूरज ढलने के बाद रुकना मना है।",
+     "text": "Aaj bhi yahan suraj dhalne ke baad rukna manaa hai.",
+     "typed": "SURAJ DHALNE KE BAAD",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card BOARD LAGA HAI",
+     "id": 14,
+     "spoken": "किले के बाहर इसका बोर्ड साफ़ लगा है।",
+     "text": "Kile ke bahar iska board saaf laga hai.",
+     "typed": "BOARD LAGA HAI",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card AJEEB AWAAZEIN",
+     "id": 15,
+     "spoken": "लोग कहते हैं, रात को यहाँ अजीब आवाज़ें आती हैं।",
+     "text": "Log kehte hain, raat ko yahan ajeeb awaazein aati hain.",
+     "typed": "AJEEB AWAAZEIN",
+     "gap_after": 0.85
+    },
+    {
+     "gap_after": 1.6,
+     "hero": "big type KOI NAHI JAANTA",
+     "id": 16,
+     "spoken": "सच क्या है, ये कोई नहीं जानता।",
+     "text": "Sach kya hai, ye koi nahi jaanta.",
+     "typed": "KOI NAHI JAANTA"
+    }
+   ],
+   "take": "T02_bhangarh"
+  },
+  {
+   "lines": [
+    {
+     "hero": "photo palace corridor",
+     "id": 17,
+     "spoken": "दूसरी जगह है पुणे का शनिवार वाडा।",
+     "text": "Dusri jagah hai Pune ka Shaniwar Wada.",
+     "typed": "SHANIWAR WADA",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card PESHWA BAJIRAO",
+     "id": 18,
+     "spoken": "ये महल पेशवा बाजीराव के समय बना था।",
+     "text": "Ye mahal Peshwa Bajirao ke samay bana tha.",
+     "typed": "PESHWA BAJIRAO",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card SHAAN AUR TAAKAT",
+     "id": 19,
+     "spoken": "यहाँ कभी शान और ताक़त का दरबार लगता था।",
+     "text": "Yahan kabhi shaan aur taakat ka darbaar lagta tha.",
+     "typed": "SHAAN AUR TAAKAT",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "big type EK RAAT",
+     "id": 20,
+     "spoken": "पर एक रात यहाँ खून खराबा हो गया।",
+     "text": "Par ek raat yahan khoon kharaaba ho gaya.",
+     "typed": "EK RAAT",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card NARAYANRAO",
+     "id": 21,
+     "spoken": "युवा पेशवा नारायणराव की हत्या कर दी गई।",
+     "text": "Yuva Peshwa Narayanrao ki hatya kar di gayi.",
+     "typed": "NARAYANRAO",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card MADAD KI PUKAAR",
+     "id": 22,
+     "spoken": "कहा जाता है, वो मदद के लिए चिल्लाए थे।",
+     "text": "Kaha jaata hai, woh madad ke liye chillaye the.",
+     "typed": "MADAD KI PUKAAR",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "big type KAAKA MUJHE BACHAAO",
+     "id": 23,
+     "spoken": "उनकी पुकार थी, काका, मुझे बचाओ।",
+     "text": "Unki pukaar thi, kaaka, mujhe bachaao.",
+     "typed": "KAAKA MUJHE BACHAAO",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card POORNIMA KI RAAT",
+     "id": 24,
+     "spoken": "लोग कहते हैं, पूर्णिमा की रात वो आवाज़ सुनाई देती है।",
+     "text": "Log kehte hain, poornima ki raat woh awaaz sunai deti hai.",
+     "typed": "POORNIMA KI RAAT",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card CHUP DEEWAREIN",
+     "id": 25,
+     "spoken": "महल की दीवारें आज भी चुप खड़ी हैं।",
+     "text": "Mahal ki deewarein aaj bhi chup khadi hain.",
+     "typed": "CHUP DEEWAREIN",
+     "gap_after": 0.85
+    },
+    {
+     "gap_after": 1.6,
+     "hero": "big type KHAMOSHI",
+     "id": 26,
+     "spoken": "पर उनकी ख़ामोशी बहुत कुछ कहती है।",
+     "text": "Par unki khamoshi bahut kuch kehti hai.",
+     "typed": "KHAMOSHI"
+    }
+   ],
+   "take": "T03_shaniwar_wada"
+  },
+  {
+   "lines": [
+    {
+     "hero": "photo foggy beach",
+     "id": 27,
+     "spoken": "तीसरी जगह है सूरत का डुमस समुंदर किनारा।",
+     "text": "Teesri jagah hai Surat ka Dumas samundar kinara.",
+     "typed": "DUMAS BEACH",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card DIN MEIN LOG",
+     "id": 28,
+     "spoken": "दिन में यहाँ लोग घूमने आते हैं।",
+     "text": "Din mein yahan log ghoomne aate hain.",
+     "typed": "DIN MEIN LOG",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card SUNSAAN KINARA",
+     "id": 29,
+     "spoken": "रात होते ही किनारा बिल्कुल सुनसान हो जाता है।",
+     "text": "Raat hote hi kinara bilkul sunsaan ho jaata hai.",
+     "typed": "SUNSAAN KINARA",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "stamp SHAMSHAAN",
+     "id": 30,
+     "spoken": "पास में ही एक श्मशान भी है।",
+     "text": "Paas mein hi ek shamshaan bhi hai.",
+     "typed": "SHAMSHAAN",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card SARGOSHIYAN",
+     "id": 31,
+     "spoken": "कहा जाता है, हवा में सरगोशियाँ सुनाई देती हैं।",
+     "text": "Kaha jaata hai, hawa mein sargoshiyan sunai deti hain.",
+     "typed": "SARGOSHIYAN",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card NAAM PUKAAR",
+     "id": 32,
+     "spoken": "कुछ लोगों को लगा, कोई उनका नाम पुकार रहा है।",
+     "text": "Kuch logon ko laga, koi unka naam pukaar raha hai.",
+     "typed": "NAAM PUKAAR",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card RAAT KI AWAAZ",
+     "id": 33,
+     "spoken": "कुत्ते भी रात को अजीब तरह भौंकते हैं।",
+     "text": "Kutte bhi raat ko ajeeb tarah bhonkte hain.",
+     "typed": "RAAT KI AWAAZ",
+     "gap_after": 0.85
+    },
+    {
+     "gap_after": 1.6,
+     "hero": "big type LOG DARTE HAIN",
+     "id": 34,
+     "spoken": "इसलिए रात को यहाँ रुकने से लोग डरते हैं।",
+     "text": "Isliye raat ko yahan rukne se log darte hain.",
+     "typed": "LOG DARTE HAIN"
+    }
+   ],
+   "take": "T04_dumas"
+  },
+  {
+   "lines": [
+    {
+     "hero": "photo abandoned village",
+     "id": 35,
+     "spoken": "चौथी जगह है राजस्थान का कुलधरा गाँव।",
+     "text": "Chauthi jagah hai Rajasthan ka Kuldhara gaanv.",
+     "typed": "KULDHARA",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card PALIWAL PARIVAAR",
+     "id": 36,
+     "spoken": "यहाँ कभी पालीवाल ब्राह्मण परिवार रहते थे।",
+     "text": "Yahan kabhi Paliwal Brahman parivaar rehte the.",
+     "typed": "PALIWAL PARIVAAR",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "big type EK RAAT MEIN KHAALI",
+     "id": 37,
+     "spoken": "फिर एक रात पूरा गाँव खाली हो गया।",
+     "text": "Phir ek raat poora gaanv khaali ho gaya.",
+     "typed": "EK RAAT MEIN KHAALI",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card MANTRI KA DAR",
+     "id": 38,
+     "spoken": "कहा जाता है, एक मंत्री के डर से लोग चले गए।",
+     "text": "Kaha jaata hai, ek mantri ke dar se log chale gaye.",
+     "typed": "MANTRI KA DAR",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "stamp SHRAAP",
+     "id": 39,
+     "spoken": "जाते जाते उन्होंने इस जगह को श्राप दिया।",
+     "text": "Jaate jaate unhone is jagah ko shraap diya.",
+     "typed": "SHRAAP",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card KOI BAS NAHI PAAYA",
+     "id": 40,
+     "spoken": "उसके बाद यहाँ कोई बस नहीं पाया।",
+     "text": "Uske baad yahan koi bas nahi paaya.",
+     "typed": "KOI BAS NAHI PAAYA",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card KHAALI GHAR",
+     "id": 41,
+     "spoken": "आज भी खाली घर कतार में खड़े हैं।",
+     "text": "Aaj bhi khaali ghar kataar mein khade hain.",
+     "typed": "KHAALI GHAR",
+     "gap_after": 0.85
+    },
+    {
+     "gap_after": 1.6,
+     "hero": "card PURANI KAHAANI",
+     "id": 42,
+     "spoken": "हर दरवाज़ा जैसे कोई पुरानी कहानी छुपाए है।",
+     "text": "Har darwaaza jaise koi purani kahaani chhupaaye hai.",
+     "typed": "PURANI KAHAANI"
+    }
+   ],
+   "take": "T05_kuldhara"
+  },
+  {
+   "lines": [
+    {
+     "hero": "big type SACH YA DAR",
+     "id": 43,
+     "spoken": "ये कहानियाँ सच हैं, या सिर्फ़ डर?",
+     "text": "Ye kahaniyan sach hain, ya sirf dar?",
+     "typed": "SACH YA DAR",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card VIGYAAN",
+     "id": 44,
+     "spoken": "विज्ञान के पास हर सवाल का जवाब नहीं है।",
+     "text": "Vigyaan ke paas har sawaal ka jawaab nahi hai.",
+     "typed": "VIGYAAN",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card JAGAHEN ASLI HAIN",
+     "id": 45,
+     "spoken": "पर इतना पक्का है, ये जगहें असली हैं।",
+     "text": "Par itna pakka hai, ye jagahen asli hain.",
+     "typed": "JAGAHEN ASLI HAIN",
+     "gap_after": 0.85
+    },
+    {
+     "hero": "card ITIHAAS ASLI HAI",
+     "id": 46,
+     "spoken": "उनका इतिहास भी असली है।",
+     "text": "Unka itihaas bhi asli hai.",
+     "typed": "ITIHAAS ASLI HAI",
+     "gap_after": 0.85
+    },
+    {
+     "gap_after": 0.85,
+     "hero": "stamp AKELE MAT JAANA",
+     "id": 47,
+     "spoken": "रात को वहाँ जाओ, तो अकेले मत जाना।",
+     "text": "Raat ko wahan jaao, to akele mat jaana.",
+     "typed": "AKELE MAT JAANA"
+    },
+    {
+     "gap_after": 1.6,
+     "hero": "pull back title",
+     "id": 48,
+     "spoken": "क्योंकि अँधेरे में, हर आवाज़ अपनी नहीं होती।",
+     "text": "Kyunki andhere mein, har awaaz apni nahi hoti.",
+     "typed": "HAR AWAAZ APNI NAHI"
+    }
+   ],
+   "take": "T06_close"
+  }
+ ],
+ "title": "Bharat Ki Darawni Jagahen"
+}

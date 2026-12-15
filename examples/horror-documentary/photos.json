@@ -1,0 +1,10 @@
+{
+ "grade": "natural",
+ "photos": [
+  {"id": "P01", "what": "Raat mein toota hua kila, chaand aur dhundh (Bhangarh ke liye illustration)", "kind": "color", "file": "bhangarh-fort.jpg", "credit": "AI-generated illustration for this film; not a real photo of Bhangarh or any real place"},
+  {"id": "P02", "what": "Andhera mahal ka galiyara, diya aur parchaaiyan (Shaniwar Wada ke liye illustration)", "kind": "color", "file": "shaniwar-palace.jpg", "credit": "AI-generated illustration for this film; not a real photo of Shaniwar Wada or any real place"},
+  {"id": "P03", "what": "Dhundh bhara sunsaan samundar kinara raat mein (Dumas ke liye illustration)", "kind": "color", "file": "dumas-beach.jpg", "credit": "AI-generated illustration for this film; not a real photo of Dumas Beach or any real place"},
+  {"id": "P04", "what": "Khaali purana registani gaanv raat mein (Kuldhara ke liye illustration)", "kind": "color", "file": "kuldhara-village.jpg", "credit": "AI-generated illustration for this film; not a real photo of Kuldhara or any real place"}
+ ],
+ "recreations": []
+}
