@@ -1,0 +1,425 @@
+{
+ "fact_notes": [
+  "Janm Ajay Mohan Singh Bisht, 5 June 1972, Garhwal (aaj Uttarakhand); pita forest ranger; BSc Mathematics.",
+  "1990 Mahant Avaidyanath se mulaqaat; Nov 1993 Gorakhpur; 15 Feb 1994 diksha, Yogi Adityanath bane.",
+  "1998 Gorakhpur se MP, umar 26; 2002 Hindu Yuva Vahini; Sept 2014 Gorakhnath Math ke mahant.",
+  "2017 UP mukhyamantri; 2022 dusri term. Samarthak/aalochak ki raay attribution ke saath, neutral.",
+  "Koi asli photo ya asli chehra nahi; saari tasveerein AI illustrations hain. Koi party logo nahi."
+ ],
+ "takes": [
+  {
+   "take": "T01_cold_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Ek chhota sa pahadi gaanv.",
+     "spoken": "एक छोटा सा पहाड़ी गाँव।",
+     "hero": "PAHADI GAANV",
+     "typed": "PAHADI GAANV",
+     "gap_after": 0.7
+    },
+    {
+     "id": 2,
+     "text": "Wahan se nikla ek ladka.",
+     "spoken": "वहाँ से निकला एक लड़का।",
+     "hero": "EK LADKA",
+     "typed": "EK LADKA",
+     "gap_after": 0.7
+    },
+    {
+     "id": 3,
+     "text": "Jo pehle sadhu bana.",
+     "spoken": "जो पहले साधु बना।",
+     "hero": "PEHLE SADHU",
+     "typed": "PEHLE SADHU",
+     "gap_after": 0.7
+    },
+    {
+     "id": 4,
+     "text": "Phir sansad tak pahuncha.",
+     "spoken": "फिर संसद तक पहुँचा।",
+     "hero": "PHIR SANSAD",
+     "typed": "PHIR SANSAD",
+     "gap_after": 0.7
+    },
+    {
+     "id": 5,
+     "text": "Aur phir ek bade rajya ka mukhyamantri bana.",
+     "spoken": "और फिर एक बड़े राज्य का मुख्यमंत्री बना।",
+     "hero": "MUKHYAMANTRI",
+     "typed": "MUKHYAMANTRI",
+     "gap_after": 0.7
+    },
+    {
+     "id": 6,
+     "text": "Ye kahaani hai Yogi Adityanath ki.",
+     "spoken": "यह कहानी है योगी आदित्यनाथ की।",
+     "hero": "YOGI ADITYANATH",
+     "typed": "YOGI ADITYANATH",
+     "gap_after": 0.7
+    }
+   ]
+  },
+  {
+   "take": "T02_bachpan",
+   "lines": [
+    {
+     "id": 7,
+     "text": "Unka janm paanch June unnees sau bahattar ko hua.",
+     "spoken": "उनका जन्म पाँच जून उन्नीस सौ बहत्तर को हुआ।",
+     "hero": "5 JUNE 1972",
+     "typed": "5 JUNE 1972",
+     "gap_after": 0.7
+    },
+    {
+     "id": 8,
+     "text": "Janm ka naam tha Ajay Mohan Singh Bisht.",
+     "spoken": "जन्म का नाम था अजय मोहन सिंह बिष्ट।",
+     "hero": "AJAY MOHAN SINGH BISHT",
+     "typed": "AJAY MOHAN SINGH BISHT",
+     "gap_after": 0.7
+    },
+    {
+     "id": 9,
+     "text": "Janm Garhwal ke pahadon mein hua, jo aaj Uttarakhand hai.",
+     "spoken": "जन्म गढ़वाल के पहाड़ों में हुआ, जो आज उत्तराखंड है।",
+     "hero": "GARHWAL",
+     "typed": "GARHWAL",
+     "gap_after": 0.7
+    },
+    {
+     "id": 10,
+     "text": "Unke pita ek forest ranger the.",
+     "spoken": "उनके पिता एक फ़ॉरेस्ट रेंजर थे।",
+     "hero": "FOREST RANGER",
+     "typed": "FOREST RANGER",
+     "gap_after": 0.7
+    },
+    {
+     "id": 11,
+     "text": "Ghar mein saat bhai behen the.",
+     "spoken": "घर में सात भाई बहन थे।",
+     "hero": "SAAT BHAI BEHEN",
+     "typed": "SAAT BHAI BEHEN",
+     "gap_after": 0.7
+    },
+    {
+     "id": 12,
+     "text": "Padhai mein unhone ganit chuna.",
+     "spoken": "पढ़ाई में उन्होंने गणित चुना।",
+     "hero": "GANIT",
+     "typed": "GANIT",
+     "gap_after": 0.7
+    },
+    {
+     "id": 13,
+     "text": "Unhone ganit mein BSc ki degree li.",
+     "spoken": "उन्होंने गणित में बी एस सी की डिग्री ली।",
+     "hero": "BSc GANIT",
+     "typed": "BSc GANIT",
+     "gap_after": 0.7
+    },
+    {
+     "id": 14,
+     "text": "Unnees sau nabbe mein unki mulaqaat Mahant Avaidyanath se hui.",
+     "spoken": "उन्नीस सौ नब्बे में उनकी मुलाक़ात महंत अवैद्यनाथ से हुई।",
+     "hero": "1990 MULAQAAT",
+     "typed": "1990 MULAQAAT",
+     "gap_after": 0.7
+    },
+    {
+     "id": 15,
+     "text": "Woh Gorakhpur ke Gorakhnath Math ke mahant the.",
+     "spoken": "वह गोरखपुर के गोरखनाथ मठ के महंत थे।",
+     "hero": "GORAKHNATH MATH",
+     "typed": "GORAKHNATH MATH",
+     "gap_after": 0.7
+    },
+    {
+     "id": 16,
+     "text": "Us mulaqaat ne unki zindagi ki disha badal di.",
+     "spoken": "उस मुलाक़ात ने उनकी ज़िंदगी की दिशा बदल दी।",
+     "hero": "DISHA BADLI",
+     "typed": "DISHA BADLI",
+     "gap_after": 0.7
+    }
+   ]
+  },
+  {
+   "take": "T03_diksha",
+   "lines": [
+    {
+     "id": 17,
+     "text": "November unnees sau tiranve mein woh ghar chhodkar Gorakhpur chale gaye.",
+     "spoken": "नवंबर उन्नीस सौ तिरानवे में वह घर छोड़कर गोरखपुर चले गए।",
+     "hero": "1993 GORAKHPUR",
+     "typed": "1993 GORAKHPUR",
+     "gap_after": 0.7
+    },
+    {
+     "id": 18,
+     "text": "Maa baap ko laga woh kaam dhoondhne ja rahe hain.",
+     "spoken": "माँ बाप को लगा वह काम ढूँढने जा रहे हैं।",
+     "hero": "KAAM KI TALAASH?",
+     "typed": "KAAM KI TALAASH?",
+     "gap_after": 0.7
+    },
+    {
+     "id": 19,
+     "text": "Pandraah February unnees sau chauranve ko unhe diksha mili.",
+     "spoken": "पंद्रह फ़रवरी उन्नीस सौ चौरानवे को उन्हें दीक्षा मिली।",
+     "hero": "15 FEB 1994 DIKSHA",
+     "typed": "15 FEB 1994 DIKSHA",
+     "gap_after": 0.7
+    },
+    {
+     "id": 20,
+     "text": "Ajay Bisht ab Yogi Adityanath ban gaye.",
+     "spoken": "अजय बिष्ट अब योगी आदित्यनाथ बन गए।",
+     "hero": "YOGI ADITYANATH",
+     "typed": "YOGI ADITYANATH",
+     "gap_after": 0.7
+    },
+    {
+     "id": 21,
+     "text": "Woh Nath sampraday ke yogi bane.",
+     "spoken": "वह नाथ संप्रदाय के योगी बने।",
+     "hero": "NATH SAMPRADAY",
+     "typed": "NATH SAMPRADAY",
+     "gap_after": 0.7
+    },
+    {
+     "id": 22,
+     "text": "Guru ne unhe apna uttaradhikari chuna.",
+     "spoken": "गुरु ने उन्हें अपना उत्तराधिकारी चुना।",
+     "hero": "UTTARADHIKARI",
+     "typed": "UTTARADHIKARI",
+     "gap_after": 0.7
+    },
+    {
+     "id": 23,
+     "text": "Math ki zimmedari dheere dheere unke kandhon par aayi.",
+     "spoken": "मठ की ज़िम्मेदारी धीरे धीरे उनके कंधों पर आई।",
+     "hero": "MATH KI ZIMMEDARI",
+     "typed": "MATH KI ZIMMEDARI",
+     "gap_after": 0.7
+    },
+    {
+     "id": 24,
+     "text": "Phir raajneeti ka raasta khula.",
+     "spoken": "फिर राजनीति का रास्ता खुला।",
+     "hero": "RAAJNEETI",
+     "typed": "RAAJNEETI",
+     "gap_after": 0.7
+    },
+    {
+     "id": 25,
+     "text": "Unnees sau athaanve mein woh pehli baar sansad bane.",
+     "spoken": "उन्नीस सौ अट्ठानवे में वह पहली बार सांसद बने।",
+     "hero": "1998 SANSAD",
+     "typed": "1998 SANSAD",
+     "gap_after": 0.7
+    },
+    {
+     "id": 26,
+     "text": "Us samay unki umar sirf chhabbees saal thi.",
+     "spoken": "उस समय उनकी उम्र सिर्फ़ छब्बीस साल थी।",
+     "hero": "UMAR 26",
+     "typed": "UMAR 26",
+     "gap_after": 0.7
+    }
+   ]
+  },
+  {
+   "take": "T04_sansad",
+   "lines": [
+    {
+     "id": 27,
+     "text": "Gorakhpur se woh baar baar chune gaye.",
+     "spoken": "गोरखपुर से वह बार बार चुने गए।",
+     "hero": "GORAKHPUR",
+     "typed": "GORAKHPUR",
+     "gap_after": 0.7
+    },
+    {
+     "id": 28,
+     "text": "Do hazaar do mein unhone Hindu Yuva Vahini banayi.",
+     "spoken": "दो हज़ार दो में उन्होंने हिंदू युवा वाहिनी बनाई।",
+     "hero": "2002 HINDU YUVA VAHINI",
+     "typed": "2002 HINDU YUVA VAHINI",
+     "gap_after": 0.7
+    },
+    {
+     "id": 29,
+     "text": "Unki pehchaan ek tez bolne wale neta ki bani.",
+     "spoken": "उनकी पहचान एक तेज़ बोलने वाले नेता की बनी।",
+     "hero": "TEZ BOLNE WALE NETA",
+     "typed": "TEZ BOLNE WALE NETA",
+     "gap_after": 0.7
+    },
+    {
+     "id": 30,
+     "text": "Samarthak unhe nidar kehte hain.",
+     "spoken": "समर्थक उन्हें निडर कहते हैं।",
+     "hero": "SAMARTHAK",
+     "typed": "SAMARTHAK",
+     "gap_after": 0.7
+    },
+    {
+     "id": 31,
+     "text": "Aalochak unke bayaanon par sawaal uthate rahe.",
+     "spoken": "आलोचक उनके बयानों पर सवाल उठाते रहे।",
+     "hero": "AALOCHAK",
+     "typed": "AALOCHAK",
+     "gap_after": 0.7
+    },
+    {
+     "id": 32,
+     "text": "September do hazaar chaudah mein guru ka nidhan hua.",
+     "spoken": "सितंबर दो हज़ार चौदह में गुरु का निधन हुआ।",
+     "hero": "SEPT 2014",
+     "typed": "SEPT 2014",
+     "gap_after": 0.7
+    },
+    {
+     "id": 33,
+     "text": "Uske baad woh Gorakhnath Math ke mahant bane.",
+     "spoken": "उसके बाद वह गोरखनाथ मठ के महंत बने।",
+     "hero": "MAHANT",
+     "typed": "MAHANT",
+     "gap_after": 0.7
+    },
+    {
+     "id": 34,
+     "text": "Sadhu aur neta, dono pehchaan saath chali.",
+     "spoken": "साधु और नेता, दोनों पहचान साथ चलीं।",
+     "hero": "SADHU AUR NETA",
+     "typed": "SADHU AUR NETA",
+     "gap_after": 0.7
+    }
+   ]
+  },
+  {
+   "take": "T05_mukhyamantri",
+   "lines": [
+    {
+     "id": 35,
+     "text": "Do hazaar satrah mein Uttar Pradesh mein chunaav hue.",
+     "spoken": "दो हज़ार सत्रह में उत्तर प्रदेश में चुनाव हुए।",
+     "hero": "2017 CHUNAAV",
+     "typed": "2017 CHUNAAV",
+     "gap_after": 0.7
+    },
+    {
+     "id": 36,
+     "text": "Unki party ko badi jeet mili.",
+     "spoken": "उनकी पार्टी को बड़ी जीत मिली।",
+     "hero": "BADI JEET",
+     "typed": "BADI JEET",
+     "gap_after": 0.7
+    },
+    {
+     "id": 37,
+     "text": "Woh Uttar Pradesh ke mukhyamantri bane.",
+     "spoken": "वह उत्तर प्रदेश के मुख्यमंत्री बने।",
+     "hero": "MUKHYAMANTRI 2017",
+     "typed": "MUKHYAMANTRI 2017",
+     "gap_after": 0.7
+    },
+    {
+     "id": 38,
+     "text": "Samarthak kehte hain kanoon vyavastha majboot hui.",
+     "spoken": "समर्थक कहते हैं क़ानून व्यवस्था मज़बूत हुई।",
+     "hero": "KANOON VYAVASTHA",
+     "typed": "KANOON VYAVASTHA",
+     "gap_after": 0.7
+    },
+    {
+     "id": 39,
+     "text": "Woh vikaas aur nivesh ki baat karte hain.",
+     "spoken": "वह विकास और निवेश की बात करते हैं।",
+     "hero": "VIKAAS",
+     "typed": "VIKAAS",
+     "gap_after": 0.7
+    },
+    {
+     "id": 40,
+     "text": "Aalochak kuch neetiyon aur bayaanon par chinta jatate hain.",
+     "spoken": "आलोचक कुछ नीतियों और बयानों पर चिंता जताते हैं।",
+     "hero": "CHINTA",
+     "typed": "CHINTA",
+     "gap_after": 0.7
+    },
+    {
+     "id": 41,
+     "text": "Do hazaar baaees mein woh phir chunaav jeete.",
+     "spoken": "दो हज़ार बाईस में वह फिर चुनाव जीते।",
+     "hero": "2022 PHIR JEET",
+     "typed": "2022 PHIR JEET",
+     "gap_after": 0.7
+    },
+    {
+     "id": 42,
+     "text": "Dusri baar mukhyamantri banna ek bada mukaam tha.",
+     "spoken": "दूसरी बार मुख्यमंत्री बनना एक बड़ा मुक़ाम था।",
+     "hero": "DUSRI TERM",
+     "typed": "DUSRI TERM",
+     "gap_after": 0.7
+    }
+   ]
+  },
+  {
+   "take": "T06_close",
+   "lines": [
+    {
+     "id": 43,
+     "text": "Pahad ke gaanv se shuru hua safar.",
+     "spoken": "पहाड़ के गाँव से शुरू हुआ सफ़र।",
+     "hero": "PAHAD SE SAFAR",
+     "typed": "PAHAD SE SAFAR",
+     "gap_after": 0.7
+    },
+    {
+     "id": 44,
+     "text": "Math se hote hue satta tak pahuncha.",
+     "spoken": "मठ से होते हुए सत्ता तक पहुँचा।",
+     "hero": "MATH SE SATTA",
+     "typed": "MATH SE SATTA",
+     "gap_after": 0.7
+    },
+    {
+     "id": 45,
+     "text": "Unki kahaani par raay alag alag hai.",
+     "spoken": "उनकी कहानी पर राय अलग अलग है।",
+     "hero": "RAAY ALAG ALAG",
+     "typed": "RAAY ALAG ALAG",
+     "gap_after": 0.7
+    },
+    {
+     "id": 46,
+     "text": "Koi unhe majboot neta maanta hai.",
+     "spoken": "कोई उन्हें मज़बूत नेता मानता है।",
+     "hero": "MAJBOOT NETA?",
+     "typed": "MAJBOOT NETA?",
+     "gap_after": 0.7
+    },
+    {
+     "id": 47,
+     "text": "Koi unki raajneeti par sawaal karta hai.",
+     "spoken": "कोई उनकी राजनीति पर सवाल करता है।",
+     "hero": "SAWAAL?",
+     "typed": "SAWAAL?",
+     "gap_after": 0.7
+    },
+    {
+     "id": 48,
+     "text": "Lekin ye safar Bharat ki raajneeti ki ek badi kahaani hai.",
+     "spoken": "लेकिन यह सफ़र भारत की राजनीति की एक बड़ी कहानी है।",
+     "hero": "EK BADI KAHAANI",
+     "typed": "EK BADI KAHAANI",
+     "gap_after": 0.7
+    }
+   ]
+  }
+ ]
+}

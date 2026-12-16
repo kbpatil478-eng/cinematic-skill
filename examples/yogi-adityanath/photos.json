@@ -1,0 +1,34 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "Garhwal pahadi gaanv subah (illustration)",
+   "kind": "color",
+   "file": "garhwal-village.jpg",
+   "credit": "AI-generated illustration for this film; not a real photo of any real village or person"
+  },
+  {
+   "id": "P02",
+   "what": "Gorakhnath Math jaisa mandir parisar, peeche se sadhu silhouette (illustration)",
+   "kind": "color",
+   "file": "gorakhnath-math.jpg",
+   "credit": "AI-generated illustration; not a real photo of Gorakhnath Math or Yogi Adityanath"
+  },
+  {
+   "id": "P03",
+   "what": "Sansad bhavan generic (illustration)",
+   "kind": "color",
+   "file": "parliament.jpg",
+   "credit": "AI-generated illustration; generic parliament building, no party symbols"
+  },
+  {
+   "id": "P04",
+   "what": "Bheed ke saamne peeche se saffron vastra wala sadhu silhouette (illustration)",
+   "kind": "color",
+   "file": "monk-crowd.jpg",
+   "credit": "AI-generated illustration; generic figure, not a likeness of Yogi Adityanath or any real person"
+  }
+ ],
+ "recreations": []
+}
